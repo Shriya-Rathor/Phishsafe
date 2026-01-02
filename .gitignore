@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+*.pytest_cache/
+*.pyc
+
+# Environments
+.env
+.env.*
+venv/
+venv_*/
+.env.local
+
+# Jupyter
+.ipynb_checkpoints
+
+# VS Code / IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data and models
+data/
+model/
+
+# Logs
+*.log
+
+# Streamlit cache
+.streamlit/
+
+# OneDrive temp
+~$*
